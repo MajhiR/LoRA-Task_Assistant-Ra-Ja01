@@ -1,0 +1,31 @@
+# Core dependencides
+torch>=2.9.1
+torchvision>=0.24.1
+torchaudio>=2.9.1
+transformers>=4.41.2
+peft==0.8.2
+bitsandbytes==0.43.0
+accelerate==0.34.1
+datasets==2.19.0
+trl==0.8.0
+wandb==0.16.0
+unsloth==2025.3.3
+streamlit==1.30.0
+fastapi==0.104.1
+uvicorn==0.24.0
+pyyaml==6.0.1
+# tokenizers pin removed to allow resolver to choose a compatible version with transformers
+safetensors==0.4.3
+
+pandas==2.3.3
+
+
+# Use a modern NumPy 1.x release compatible with Python 3.11 and other deps
+numpy==1.26.4
+pandas==2.3.3
+
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.67.0
+requests==2.31.0

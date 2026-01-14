@@ -1,0 +1,24 @@
+model:
+  name: "microsoft/Phi-4-mini-instruct"
+  device: "cuda"
+  temperature: 0.7
+  dtype: "float16"
+  top_p: 0.9
+  repetition_penalty: 1.1
+
+lora:
+  rank: 16
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+training:
+  epovhs: 3
+  batch_size: 4
+  learning_rate: 2e-4
+  micro_batch_size: 2
+  max_seq_length: 512
+
+data:
+  train_file: "data/training/train.jsonl"
+  validation_file: "data/validation/val.jsonl"
